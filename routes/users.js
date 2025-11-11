@@ -1,4 +1,4 @@
-import { Router } from 'express';
+import { response, Router } from 'express';
 import { v4 as uuidv4 } from 'uuid';
 import fs from 'fs';
 import path from 'path';
@@ -81,7 +81,7 @@ router.post('/new-user', (req, res) => {
     // Save updated tasks back to JSON file
     writeUsers(users)
 
-    res.status(201).json({ success: true, data: newUser });
+    res.status(201).json({ success: true, response: "User Added Successfully" });
 });
 
 // PUT edit user details
@@ -112,7 +112,7 @@ router.put('/update-user/:id', (req, res) => {
 
     writeUsers(users)
 
-    res.status(200).json({ success: true, data: users });
+    res.status(200).json({ success: true, response: "User Details Updated Successfully" });
 
 });
 
@@ -135,7 +135,9 @@ router.delete('/delete-user/:id', (req, res) => {
 
     writeUsers(users)
 
-    res.status(200).json({success: true, response: 'task deleted successfully', data: users})
+    const safeusers = users.users.map(({password, ...rest}) => rest);
+
+    res.status(200).json({success: true, response: 'task deleted successfully', data: safeusers})
 });
 
 // User creates new task 
@@ -176,6 +178,8 @@ router.post('/:id/create-task', (req, res) => {
     tasks.tasks.push(newTask);
     users.users[userInd] = updatedUser;
 
+    const safeusers = users.users.map(({password, ...rest}) => rest);
+
     // Save updated tasks/user back to JSON file
     writeTasks(tasks)
     writeUsers(users)
@@ -183,7 +187,7 @@ router.post('/:id/create-task', (req, res) => {
     res.status(201).json({ 
         success: true, 
         data:  {
-            users: updatedUser,
+            users: safeusers,
             tasks: newTask
         }
     });
