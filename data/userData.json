@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex Johnson",
+      "email": "alex.johnson@example.com",
+      "password": "QWxleEAxMjMh",
+      "taskAssigned": [
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "name": "David Kim",
+      "email": "david.kim@example.com",
+      "password": "RGF2aWRAMTIz",
+      "taskAssigned": [
+        3
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Samantha Lee",
+      "email": "samantha.lee@example.com",
+      "password": "U2FtQGxlZTEyMw==",
+      "taskAssigned": [
+        4
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Ethan Brown",
+      "email": "ethan.brown@example.com",
+      "password": "RXRoYW4hMTIz",
+      "taskAssigned": [
+        5
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Priya Singh",
+      "email": "priya.singh@example.com",
+      "password": "UHJpeWFAMTIz",
+      "taskAssigned": [
+        6
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Michael Chen",
+      "email": "michael.chen@example.com",
+      "password": "TWljaGFlbEAxMjM=",
+      "taskAssigned": [
+        7
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Olivia Carter",
+      "email": "olivia.carter@example.com",
+      "password": "T2xpdmkxMjMh",
+      "taskAssigned": [
+        8
+      ]
+    },
+    {
+      "id": "fad87baf-1ecb-4768-95dc-8e1566c0af58",
+      "name": "John Boe",
+      "email": "john.doe@example.com",
+      "password": "am9obnliaGFpQDEy",
+      "taskAssigned": [
+        "993ddb5b-4759-4bd8-9c4e-601665b330d6",
+        "90dc4901-025b-4362-b224-23632ca0e927",
+        3
+      ]
+    },
+    {
+      "id": "43fe018b-557b-4ba9-b3e4-dd626117e386",
+      "name": "Maria Lopez",
+      "email": "maria.lopez@example.com",
+      "password": "TWFyaWFAcGFzcw==",
+      "taskAssigned": [
+        2,
+        "f4aa6cb1-633c-4df7-88f9-40ebecf13b8e"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "todo-list",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dickson-025/Todo-list-express.git"
+  },
+  "author": "dikson",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Dickson-025/Todo-list-express/issues"
+  },
+  "homepage": "https://github.com/Dickson-025/Todo-list-express#readme",
+  "description": "",
+  "dependencies": {
+    "express": "4.21.2",
+    "Router": "^2.1.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

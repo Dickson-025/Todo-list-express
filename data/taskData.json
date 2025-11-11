@@ -1,0 +1,85 @@
+{
+  "tasks": [
+    {
+      "id": 4,
+      "title": "Prepare client presentation",
+      "description": "Develop a 10-slide presentation summarizing progress and upcoming milestones for the client meeting.",
+      "status": "in progress",
+      "priority": "high",
+      "due_date": "2025-11-13"
+    },
+    {
+      "id": 5,
+      "title": "Conduct code review",
+      "description": "Review pull requests for the authentication module and ensure coding standards are followed.",
+      "status": "not started",
+      "priority": "medium",
+      "due_date": "2025-11-12"
+    },
+    {
+      "id": 6,
+      "title": "Write unit tests",
+      "description": "Add unit tests for the user registration and login APIs using Jest.",
+      "status": "in progress",
+      "priority": "high",
+      "due_date": "2025-11-17"
+    },
+    {
+      "id": 7,
+      "title": "Update documentation",
+      "description": "Revise the API documentation to reflect new endpoints and authentication flow.",
+      "status": "not started",
+      "priority": "low",
+      "due_date": "2025-11-20"
+    },
+    {
+      "id": 8,
+      "title": "Schedule team retrospective",
+      "description": "Organize a retrospective meeting to discuss what went well and what can be improved in the last sprint.",
+      "status": "not started",
+      "priority": "medium",
+      "due_date": "2025-11-22"
+    },
+    {
+      "id": "993ddb5b-4759-4bd8-9c4e-601665b330d6",
+      "title": "ABHC",
+      "description": "jcjc",
+      "status": "not started",
+      "priority": "low",
+      "due_date": "2026-11-25",
+      "dueDate": "2026-11-25"
+    },
+    {
+      "id": "90dc4901-025b-4362-b224-23632ca0e927",
+      "title": "Design landing page mockup",
+      "description": "Design a responsive landing page layout for the marketing campaign using Figma.",
+      "status": "not started",
+      "priority": "medium",
+      "due_date": "2025-11-18"
+    },
+    {
+      "id": "ea76f813-1096-4223-b97f-9eacab1a2151",
+      "title": "Set up project repository",
+      "description": "Create a new GitHub repository, add collaborators, and configure branch protection rules.",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2025-11-09"
+    },
+    {
+      "id": "51f7eba6-363c-4d0a-ae48-23debf3abdb5",
+      "title": "Design 404 page mockup",
+      "description": "Design a responsive 404 not found page using Figma.",
+      "status": "in progress",
+      "priority": "low",
+      "due_date": "2025-11-18"
+    },
+    {
+      "id": "f4aa6cb1-633c-4df7-88f9-40ebecf13b8e",
+      "title": "Set up project repository",
+      "description": "Create a new GitHub repository, add collaborators, and configure branch protection rules.",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2025-11-09"
+    }
+  ]
+}
